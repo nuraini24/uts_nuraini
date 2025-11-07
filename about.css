@@ -1,0 +1,183 @@
+/* ================================
+   ROOT & GLOBAL SETTINGS
+================================ */
+:root {
+  --main-color: #ffffff;
+  --accent-color: #ffd1dc;
+  --light-bg: #fff8fa;
+  --text-color: #333;
+  --white: #fff;
+  --shadow: rgba(244, 25, 142, 0.15);
+  --radius: 15px;
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--light-bg);
+  color: var(--text-color);
+  line-height: 1.7;
+  font-family: 'Paprika', sans-serif;
+}
+
+/* ================================
+   HEADER
+================================ */
+.header {
+  width: 100%;
+  background: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  box-shadow: 0 4px 10px var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #f4198e;
+}
+
+.header .logo img {
+  width: 140px;
+}
+
+.navbar a {
+  color: var(--main-color);
+  font-weight: 600;
+  margin: 0 1rem;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.navbar a:hover {
+  color: #000;
+}
+
+/* ================================
+   SECTION TITLE
+================================ */
+.title {
+  text-align: center;
+  color: var(--main-color);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+
+.title span {
+  color: #000;
+}
+
+/* ================================
+   ABOUT SECTION
+================================ */
+.about {
+  padding: 4rem 8%;
+  background: linear-gradient(145deg, #fff, #ffe6ef);
+}
+
+.about-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+/* --- Gambar Kiri --- */
+.about-img {
+  flex: 1 1 35rem;
+  display: flex;
+  justify-content: center;
+}
+
+.about-img img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
+/* --- Konten Kanan --- */
+.about-content {
+  flex: 1 1 45rem;
+  background-color: var(--white);
+  padding: 2.5rem 3rem;
+  border-radius: var(--radius);
+  box-shadow: 0 5px 20px var(--shadow);
+}
+
+.about-content h3 {
+  color: var(--main-color);
+  font-size: 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.about-content p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: var(--text-color);
+}
+
+.about-content ul {
+  margin-left: 1.2rem;
+  list-style-type: disc;
+  color: var(--text-color);
+}
+
+/* ================================
+   FOOTER
+================================ */
+.footer {
+  background-color: var(--main-color);
+  color: #fff;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.footer .socials {
+  margin-top: 1rem;
+}
+
+.footer .socials a {
+  color: #fff;
+  font-size: 1.5rem;
+  margin: 0 0.5rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer .socials a:hover {
+  color: var(--accent-color);
+  transform: scale(1.2);
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 991px) {
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-content {
+    padding: 2rem;
+  }
+
+  .about-content h3 {
+    font-size: 1.4rem;
+  }
+
+  .about-img img {
+    max-width: 300px;
+  }
+}
